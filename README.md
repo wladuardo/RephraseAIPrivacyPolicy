@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**App:** Paraphrase Tool & AI Detector, formerly Rephrase AI
+**App:** Paraphrase Tool & AI Detector, formerly Rephrase AI  
 **Effective date:** December 17, 2026
 
 This policy explains what data the app handles, where that data goes and how you can delete it. "We" and "us" mean the developer named as the seller on the app's App Store page.
